@@ -1,7 +1,7 @@
-# This is the JSLib-npm documentation
+# This is the JSLib-npm Documentation
 ### These docs apply to version 1.8.0 of JSLib-npm
 
-<br><br><br><br>
+<br><br>
 
 # Menu:
 - [Feature list](https://example.org/)
