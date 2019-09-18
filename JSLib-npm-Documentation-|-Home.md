@@ -1,5 +1,5 @@
 # This is the JSLib-npm Documentation
-### These docs apply to version 1.8.0 of JSLib-npm
+These docs apply to versions 1.8.0 and below
 
 <br><br>
 
