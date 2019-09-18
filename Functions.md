@@ -22,6 +22,7 @@
     > Indicates an unused variable to a linter without modifying the variable.  
 - **[jsl.replaceAt()]()**
     > Replaces a character at the specified index of a string with another string.  
+  
 ## Randomization:
 - **[jsl.randRange()]()**
     > Generates highly randomized numbers from a passed numerical range.  
@@ -41,11 +42,13 @@
     > Generates a binary [0-1] UUID based on a format string.  
 - **[jsl.generateUUID.custom()]()**
     > Generates a UUID with a custom charset based on a format string.  
+  
 ## Network Stuff:
 - **[jsl.ping()]()**
     > Pings a URL and returns the status code, MIME type and response time.  
 - **[jsl.downloadFile()]()**
     > Downloads a file from a URL.  
+  
 ## File System:
 - **[jsl.logger()]()**
     > Logs a string to a file with an optional timestamp.  
