@@ -10,7 +10,6 @@ These docs apply to versions 1.8.0 and below
 [Please join my Discord server if you have any questions or need help :)](https://discord.gg/aBH4uRG)  
 
 </div>
-<br><br>
 
 # Menu:
 - [Feature list](https://example.org/)
