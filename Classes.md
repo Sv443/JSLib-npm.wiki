@@ -5,4 +5,10 @@
     > ![ProgressBar example image](https://sv443.net/cdn/jsl/doc/progress_bar_small.png)
 - **[jsl.MenuPrompt]()**
     > Creates a menu, also directly in the command line (console) - for example:
+    >
+    > <details>
+    > <summary>Test</summary>
+    >
     > ![MenuPrompt example image](https://sv443.net/cdn/jsl/doc/menu_prompt_small.png)
+    >
+    > </details>
