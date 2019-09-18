@@ -1,5 +1,5 @@
 # This is the official JSLib-npm Documentation
-These docs apply to versions 1.8.0 and below  
+These docs apply to version 1.8.0
 <br>
 <div align="center" style="text-align: center">  
   
