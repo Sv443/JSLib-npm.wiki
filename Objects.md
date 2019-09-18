@@ -1,0 +1,6 @@
+**[« Home](https://github.com/Sv443/JSLib-npm/wiki)**
+# These are all objects of the JSLib-npm library:
+- **[jsl.info]()**
+    > This object contains information about JSLib-npm. You can use this object to get the version number, the contributors, the license and more.
+- **[jsl.colors]()**
+    > You can use this object to easily color the console output. You can make the text fat, change the text color or change the background color. I recommend using this together with [template literals](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals).
