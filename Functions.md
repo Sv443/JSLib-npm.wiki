@@ -26,7 +26,7 @@
 - **[jsl.randRange()]()**
     > Generates highly randomized numbers from a passed numerical range.  
 - **[jsl.generateSeededNumbers()]()**
-    > Use this function to generate a set of numbers based on a seed. This means as long as the seed stays the same, the random numbers will be the same, no matter when and how the function is executed.  
+    > Generates a set of numbers based on a seed. As long as the seed stays the same, the random numbers will be the same, no matter when and how the function is executed.  
 - **[jsl.generateRandomSeed()]()**
     > Generates a seed to be used in [jsl.generateSeededNumbers()]()  
 - **[jsl.validateSeed()]()**
