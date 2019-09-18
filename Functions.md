@@ -43,3 +43,9 @@
     > Pings a URL and returns the status code, MIME type and response time.  
 - **[jsl.downloadFile()]()**
     > Downloads a file from a URL.  
+- **[jsl.logger()]()**
+    > Logs a string to a file with an optional timestamp.  
+- **[jsl.readdirRecursive()]()**
+    > Asynchronously recursively reads a directory, returning an array of all subdirectories and files.  
+- **[jsl.readdirRecursiveSync()]()**
+    > Does the same thing as [jsl.readdirRecursive()](), but synchronously.    
