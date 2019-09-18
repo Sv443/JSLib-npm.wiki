@@ -1,0 +1,1 @@
+**If you have any issues or want to propose a feature you'd like to see in JSLib-npm, please create a new issue [here](https://github.com/Sv443/JSLib-npm/issues/new/choose)**
