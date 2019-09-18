@@ -1,4 +1,5 @@
 # This is the JSLib-npm Documentation
+![](https://img.shields.io/bundlephobia/min/svjsl) 
 These docs apply to versions 1.8.0 and below
 
 <br><br>
