@@ -13,6 +13,7 @@ These docs apply to versions 1.8.0 and below
 
 # Menu:
 - [Feature list](https://github.com/Sv443/JSLib-npm/wiki/Feature-List)
+- [JSDoc Format](https://github.com/Sv443/JSLib-npm/wiki/JSDoc-Format)
 - [Functions](https://github.com/Sv443/JSLib-npm/wiki/Functions)
 - [Classes](https://github.com/Sv443/JSLib-npm/wiki/Classes)
 - [Objects](https://github.com/Sv443/JSLib-npm/wiki/Objects)
