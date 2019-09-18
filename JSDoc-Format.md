@@ -10,5 +10,5 @@ Here is an example of how it looks in [Visual Studio Code](https://code.visualst
 - Each piece of JSDoc documentation will have a description. It is delimited from other sections by this emoji: 🔹
 - Some of the functions / methods have special quirks to look out for or will be deprecated. This warning section is delimited from other sections with this emoji: ⚠️
 - Deprecated features are also indicated with a `@deprecated` tag.
-- Also you will always encounter a `@since` tag, which indicates with which version the feature was introduced.
+- You will always encounter a `@since` tag, which indicates with which version the feature was introduced.
 - The `@version` tag will tell you that something changed in a certain version.
