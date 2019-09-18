@@ -14,6 +14,8 @@ These docs apply to versions 1.8.0 and below
 
 </div>
   
+---
+  
 # Menu:
 - [Feature list](https://github.com/Sv443/JSLib-npm/wiki/Feature-List)
 - [JSDoc Format](https://github.com/Sv443/JSLib-npm/wiki/JSDoc-Format)
