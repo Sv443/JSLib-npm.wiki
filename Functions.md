@@ -43,11 +43,3 @@
     > Pings a URL and returns the status code, MIME type and response time.  
 - **[jsl.downloadFile()]()**
     > Downloads a file from a URL.  
-
-
-
-
-
-
-- **[jsl.]()**
-    > 
