@@ -1,13 +1,17 @@
 **[« Home](https://github.com/Sv443/JSLib-npm/wiki)**
 # These are all classes of the JSLib-npm library:
 - **[jsl.ProgressBar]()**
-    > Creates a progress bar directly in the command line (in the console) - example:
-    > ![ProgressBar example image](https://sv443.net/cdn/jsl/doc/progress_bar_small.png)
-- **[jsl.MenuPrompt]()**
-    > Creates a menu, also directly in the command line (console) - for example:
+    > Creates a progress bar directly in the command line (in the console).
     >
-    > <details>
-    > <summary>Test</summary>
+    > <details><summary>Click me to view an example of what this progress bar might look like</summary>
+    >
+    > ![ProgressBar example image](https://sv443.net/cdn/jsl/doc/progress_bar_small.png)
+    >
+    > </details>
+- **[jsl.MenuPrompt]()**
+    > Creates a menu, also directly in the command line (console).
+    >
+    > <details><summary>Click me to view an example of what this menu might look like</summary>
     >
     > ![MenuPrompt example image](https://sv443.net/cdn/jsl/doc/menu_prompt_small.png)
     >
