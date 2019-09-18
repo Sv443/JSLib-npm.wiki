@@ -5,8 +5,8 @@ Here is an example of how it looks in [Visual Studio Code](https://code.visualst
 ![(Image)](https://sv443.net/cdn/jsl/doc/jsdoc_ide.png)
   
 </div>
-
-<br>
+  
+  
 - Each piece of JSDoc documentation will have a description. It is delimited from other sections by this emoji: 🔹
 - Some of the functions / methods have special quirks to look out for or will be deprecated. This warning section is delimited from other sections with this emoji: ⚠️
 - Deprecated features are also indicated with a `@deprecated` tag.
