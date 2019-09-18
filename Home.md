@@ -6,7 +6,9 @@ These docs apply to versions 1.8.0 and below
 [![MIT License](https://img.shields.io/npm/l/svjsl)](https://sv443.net/LICENSE) [![](https://img.shields.io/npm/v/svjsl)](https://npmjs.com/package/svjsl) [![](https://img.shields.io/github/issues/Sv443/JSLib-npm)](https://github.com/Sv443/JSLib-npm/issues)  
 ![Bundle Size](https://img.shields.io/bundlephobia/min/svjsl) [![Total Downloads](https://img.shields.io/npm/dt/svjsl)](https://npmjs.com/package/svjsl) ![Snyk Vulnerabilities](https://img.shields.io/snyk/vulnerabilities/npm/svjsl)  
 ![GitHub watchers](https://img.shields.io/github/watchers/Sv443/JSLib-npm?style=social) ![GitHub stars](https://img.shields.io/github/stars/Sv443/JSLib-npm?style=social)  
-![Discord](https://img.shields.io/discord/565933531214118942)  
+  
+[Please join my Discord server if you have any questions or need help :)](https://discord.gg/aBH4uRG)  
+
 </div>
 <br><br>
 
