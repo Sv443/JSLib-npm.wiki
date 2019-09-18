@@ -23,3 +23,5 @@ These docs apply to version 1.8.0
 - [Classes](https://github.com/Sv443/JSLib-npm/wiki/Classes)
 - [Objects](https://github.com/Sv443/JSLib-npm/wiki/Objects)
 - [License and Disclaimer](https://github.com/Sv443/JSLib-npm/wiki/License-and-Disclaimer)
+  
+### If you have any issues or want to propose a feature you'd like to see in JSLib-npm, please create a new issue [here](https://github.com/Sv443/JSLib-npm/issues/new/choose)
