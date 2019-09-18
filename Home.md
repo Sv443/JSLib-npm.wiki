@@ -12,8 +12,8 @@ These docs apply to versions 1.8.0 and below
 </div>
 
 # Menu:
-- [Feature list](https://example.org/)
-- [Functions](https://example.org/)
-- [Classes](https://example.org/)
-- [Objects](https://example.org/)
-- [License and Disclaimer](https://example.org/)
+- [Feature list](https://github.com/Sv443/JSLib-npm/wiki/Feature-List)
+- [Functions](https://github.com/Sv443/JSLib-npm/wiki/Functions)
+- [Classes](https://github.com/Sv443/JSLib-npm/wiki/Classes)
+- [Objects](https://github.com/Sv443/JSLib-npm/wiki/Objects)
+- [License and Disclaimer](https://github.com/Sv443/JSLib-npm/wiki/License-and-Disclaimer)
