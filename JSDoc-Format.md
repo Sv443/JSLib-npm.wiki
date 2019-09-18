@@ -13,3 +13,4 @@ Here is an example of how it looks in [Visual Studio Code](https://code.visualst
 - You will always encounter a `@since` tag, which indicates with which version the feature was introduced.
 - The `@version` tag will tell you that something changed in a certain version.
 - If a function / method can throw an error, the `@throws` tag will tell you when this might happen.
+- Private class methods will be tagged with `@private`. This means you shouldn't use the method, or else you will probably break something.
