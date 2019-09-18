@@ -1,5 +1,5 @@
 # This is the JSLib-npm Documentation
-![](https://img.shields.io/bundlephobia/min/svjsl) 
+[![MIT License](https://img.shields.io/npm/l/svjsl)](https://sv443.net/LICENSE) [![](https://img.shields.io/npm/v/svjsl)](https://npmjs.com/package/svjsl) ![Bundle Size](https://img.shields.io/bundlephobia/min/svjsl) ![Snyk Vulnerabilities](https://img.shields.io/snyk/vulnerabilities/npm/svjsl)  
 These docs apply to versions 1.8.0 and below
 
 <br><br>
