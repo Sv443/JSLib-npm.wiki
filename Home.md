@@ -7,7 +7,7 @@ These docs apply to versions 1.8.0 and below
 ![Bundle Size](https://img.shields.io/bundlephobia/min/svjsl) [![Total Downloads](https://img.shields.io/npm/dt/svjsl)](https://npmjs.com/package/svjsl) ![Snyk Vulnerabilities](https://img.shields.io/snyk/vulnerabilities/npm/svjsl)  
 [![GitHub watchers](https://img.shields.io/github/watchers/Sv443/JSLib-npm?style=social)](https://github.com/Sv443/JSLib-npm/watchers) [![GitHub stars](https://img.shields.io/github/stars/Sv443/JSLib-npm?style=social)](https://github.com/Sv443/JSLib-npm/stargazers)  
   
-## Please join my Discord server if you have any questions or need help:
+**Please join my Discord server if you have any questions or need help with something:**
 [![Sv443 Network - click to join](https://sv443.net/cdn/jsl/doc/discord_invite.png)](https://discord.gg/aBH4uRG)
 
 </div>
