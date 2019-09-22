@@ -27,11 +27,11 @@
 ## Randomization:
 - **[jsl.randRange()]()**
     > Generates highly randomized numbers from a passed numerical range.  
-- **[jsl.generateSeededNumbers()]()**
+- **[jsl.seededRNG.generateSeededNumbers()]()**
     > Generates a set of numbers based on a seed. As long as the seed stays the same, the random numbers will be the same, no matter when and how the function is executed.  
-- **[jsl.generateRandomSeed()]()**
+- **[jsl.seededRNG.generateRandomSeed()]()**
     > Generates a seed to be used in [jsl.generateSeededNumbers()]()  
-- **[jsl.validateSeed()]()**
+- **[jsl.seededRNG.validateSeed()]()**
     > Checks whether or not a seed is valid (useful for validating user entered seeds).  
 - **[jsl.generateUUID.hexadecimal()]()**
     > Generates a hexadecimal [0-9,A-F] UUID based on a format string.  
