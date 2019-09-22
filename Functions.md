@@ -27,6 +27,8 @@
 ## Randomization:
 - **[jsl.randRange()]()**
     > Generates highly randomized numbers from a passed numerical range.  
+- **[jsl.randomizeArray()]()**
+    > Randomizes the items inside an array and returns it.   
 - **[jsl.seededRNG.generateSeededNumbers()]()**
     > Generates a set of numbers based on a seed. As long as the seed stays the same, the random numbers will be the same, no matter when and how the function is executed.  
 - **[jsl.seededRNG.generateRandomSeed()]()**
