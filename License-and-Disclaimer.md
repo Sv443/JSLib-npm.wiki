@@ -1,3 +1,4 @@
+**[« Home 🏠](https://github.com/Sv443/JSLib-npm/wiki)**
 # License:
 ### JSLib-npm is licensed under the MIT license. You can view all its details [here](https://sv443.net/LICENSE).  
   
