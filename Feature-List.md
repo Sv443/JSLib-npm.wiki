@@ -1,5 +1,5 @@
 **[« Home 🏠](https://github.com/Sv443/JSLib-npm/wiki)**
-# This is a list of features that JSLib-npm offers:
+# This is a list of features that JSLib offers:
 
 | Type | Name | Description | Return&nbsp;Type | Since&nbsp;Version |
 | --- | --- | --- | --- | --- |
