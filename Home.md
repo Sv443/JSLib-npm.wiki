@@ -9,7 +9,6 @@
 
 </div>
 
----
   
 # Menu:
 - [Feature list](https://github.com/Sv443/JSLib-npm/wiki/Feature-List)
