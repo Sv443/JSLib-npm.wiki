@@ -9,7 +9,7 @@
 
 ## 1.8.0:
 - new features:
-    - function `jsl.seededRNG.generateSeededNumbers(count, seed)` to generate `random` numbers based on a passed seed
+    - function `jsl.seededRNG.generateSeededNumbers(count, seed)` to generate "random" numbers based on a passed seed
     - function `jsl.seededRNG.generateRandomSeed(digitCount)` to generate a random seed to be used in `jsl.generateSeededNumbers()`
     - function `jsl.seededRNG.validateSeed(seed)` to check whether or not a seed is valid
     - function `jsl.mapRange(value, range_1_min, range_1_max, range_2_min, range_2_max)` to transform a value from one numerical range to another
