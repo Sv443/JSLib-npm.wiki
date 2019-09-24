@@ -16,9 +16,9 @@
 | Function | [jsl.replaceAt()]() | Replaces a character in a string with a different string | String | 1.8.0 |
 | Function | [jsl.randRange()]() | Generates highly randomized numbers from a set numerical range | Number | 1.5.0 |
 | Function | [jsl.randomizeArray()]() | Randomizes all items in an array | Array<Any> | 1.8.0 |
-| Function | [jsl.seededRNG.generateSeededNumbers()]() | Generates a set of random numbers based on a seed (same seed = same numbers) | Object | 1.8.0 |
-| Function | [jsl.seededRNG.generateRandomSeed()]() | Generates a random seed to be used in `generateSeededNumbers()` | Number | 1.8.0 |
-| Function | [jsl.seededRNG.validateSeed()]() | Checks if a seed is valid | Boolean | 1.8.0 |
+| Function | [jsl.seededRNG<br>.generateSeededNumbers()]() | Generates a set of random numbers based on a seed (same seed = same numbers) | Object | 1.8.0 |
+| Function | [jsl.seededRNG<br>.generateRandomSeed()]() | Generates a random seed to be used in `generateSeededNumbers()` | Number | 1.8.0 |
+| Function | [jsl.seededRNG<br>.validateSeed()]() | Checks if a seed is valid | Boolean | 1.8.0 |
 | Function | [jsl.foo()]() | foo | foo | 1. |
 | Function | [jsl.foo()]() | foo | foo | 1. |
 | Function | [jsl.foo()]() | foo | foo | 1. |
