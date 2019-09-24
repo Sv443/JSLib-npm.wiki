@@ -1,4 +1,4 @@
-**[« Home](https://github.com/Sv443/JSLib-npm/wiki)**
+**[« Home 🏠](https://github.com/Sv443/JSLib-npm/wiki)**
 # These are all classes of the JSLib-npm library:
 - **[jsl.ProgressBar]()**
     > Creates a progress bar directly in the command line (in the console).
