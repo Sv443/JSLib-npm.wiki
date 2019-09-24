@@ -3,6 +3,7 @@
 
 <br>
 ## Functions:
+
 | Name | Description | Return&nbsp;Type | Since&nbsp;Version |
 | --- | --- | --- | --- |
 | [isEmpty()]() | Checks if a variable is empty | Boolean | 1.4.0 |
@@ -34,14 +35,16 @@
 
 <br>
 ## Classes:
+
 | Name | Description | Since&nbsp;Version |
-| --- | --- | --- | --- |
+| --- | --- | --- |
 | [ProgressBar]() | Creates a progress bar in the command line (console) | 1.7.0 |
 | [MenuPrompt]() | Creates an interactive menu in the command line (console) | 1.8.0 |
 
 <br>
 ## Objects:
+
 | Name | Description | Since&nbsp;Version |
-| --- | --- | --- | --- |
+| --- | --- | --- |
 | [info]() | This object contains information about JSLib, like the version, the contributors, the documentation URL and more | 1.5.0 |
 | [colors]() | This object can be used to add color to the console output. Is especially useful with [template literals](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals) | 1.8.0 |
