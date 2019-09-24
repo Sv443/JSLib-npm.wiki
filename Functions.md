@@ -1,4 +1,4 @@
-**[« Home](https://github.com/Sv443/JSLib-npm/wiki)**
+**[« Home 🏠](https://github.com/Sv443/JSLib-npm/wiki)**
 # These are all functions of the JSLib-npm library:
 ## Miscellaneous:
 - **[jsl.isEmpty()]()**
