@@ -8,7 +8,7 @@
 [![GitHub watchers](https://img.shields.io/github/watchers/Sv443/JSLib-npm?style=social)](https://github.com/Sv443/JSLib-npm/watchers) [![GitHub stars](https://img.shields.io/github/stars/Sv443/JSLib-npm?style=social)](https://github.com/Sv443/JSLib-npm/stargazers)  
 
 </div>
-  
+
 ---
   
 # Menu:
