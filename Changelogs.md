@@ -1,4 +1,4 @@
-**[« Home](https://github.com/Sv443/JSLib-npm/wiki)**
+**[« Home 🏠](https://github.com/Sv443/JSLib-npm/wiki)**
 # These are all the changelogs of JSLib:
 
 - **[1.8.0 (Current)](#180)**
