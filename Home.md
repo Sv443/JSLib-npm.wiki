@@ -1,5 +1,7 @@
 <div align="center" style="text-align: center">  
   
+# JSLib (npm) - Documentation
+
 [![MIT License](https://img.shields.io/npm/l/svjsl)](https://sv443.net/LICENSE) [![](https://img.shields.io/npm/v/svjsl)](https://npmjs.com/package/svjsl) [![](https://img.shields.io/github/issues/Sv443/JSLib-npm)](https://github.com/Sv443/JSLib-npm/issues)  
 ![Bundle Size](https://img.shields.io/bundlephobia/min/svjsl) [![Total Downloads](https://img.shields.io/npm/dt/svjsl)](https://npmjs.com/package/svjsl) ![Snyk Vulnerabilities](https://img.shields.io/snyk/vulnerabilities/npm/svjsl)  
 [![GitHub watchers](https://img.shields.io/github/watchers/Sv443/JSLib-npm?style=social)](https://github.com/Sv443/JSLib-npm/watchers) [![GitHub stars](https://img.shields.io/github/stars/Sv443/JSLib-npm?style=social)](https://github.com/Sv443/JSLib-npm/stargazers)  
