@@ -1,7 +1,6 @@
 <div align="center" style="text-align: center">  
 
 [![JSLib Banner](https://sv443.net/cdn/jsl/icons/github_banner_abstract_slim_1700x309.png)](https://github.com/Sv443/JSLib-npm)
-
 # JSLib (npm) - Documentation
 
 [![MIT License](https://img.shields.io/npm/l/svjsl)](https://sv443.net/LICENSE) [![](https://img.shields.io/npm/v/svjsl)](https://npmjs.com/package/svjsl) [![](https://img.shields.io/github/issues/Sv443/JSLib-npm)](https://github.com/Sv443/JSLib-npm/issues)  
