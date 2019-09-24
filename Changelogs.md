@@ -1,6 +1,13 @@
 # These are all the changelogs of JSLib:
 
-## 1.8.0 (Current):
+- [1.8.0 (Current)](#180)
+- [1.7.0](#170)
+- [1.6.6](#166)
+- [1.6.5](#165)
+
+<br><br><br>
+
+## 1.8.0:
 - new features:
     - function "jsl.seededRNG.generateSeededNumbers(count, seed)" to generate "random" numbers based on a passed seed
     - function "jsl.seededRNG.generateRandomSeed(digitCount)" to generate a random seed to be used in "jsl.generateSeededNumbers()"
@@ -39,7 +46,7 @@
 
 <br><br><br>
 
-# 1.7.0:
+## 1.7.0:
 - fixed typo in "readme.md"
 - added "ProgressBar" class to create a dynamic progress bar
 - added function "jsl.readdirRecursive(folder, callback(err, result){})" to read a folder and its subfolders asynchronously
