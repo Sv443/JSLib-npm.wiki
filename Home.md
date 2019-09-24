@@ -20,6 +20,8 @@
 - [Changelogs](https://github.com/Sv443/JSLib-npm/wiki/Changelogs)
 - [License and Disclaimer](https://github.com/Sv443/JSLib-npm/wiki/License-and-Disclaimer)
 
+<br><br>
+
 <div align="center" style="text-align: center">
 
 **Please feel free to join my Discord server if you have any questions or need help with something:**  
