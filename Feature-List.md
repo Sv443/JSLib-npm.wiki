@@ -2,6 +2,7 @@
 # This is a list of features that JSLib offers:
 
 <br>
+
 ## Functions:
 
 | Name | Description | Return&nbsp;Type | Since&nbsp;Version |
@@ -34,6 +35,7 @@
 | [readdirRecursiveSync()]() | Just like `readdirRecursive()`, but synchronous | Array<String> | 1.7.0 |
 
 <br>
+
 ## Classes:
 
 | Name | Description | Since&nbsp;Version |
@@ -42,6 +44,7 @@
 | [MenuPrompt]() | Creates an interactive menu in the command line (console) | 1.8.0 |
 
 <br>
+
 ## Objects:
 
 | Name | Description | Since&nbsp;Version |
