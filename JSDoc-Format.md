@@ -1,4 +1,4 @@
-**[« Home](https://github.com/Sv443/JSLib-npm/wiki)**  
+**[« Home 🏠](https://github.com/Sv443/JSLib-npm/wiki)**  
   
 JSLib-npm uses JSDoc to provide documentation directly inside some IDEs.  
 Here is an example of how it looks in [Visual Studio Code](https://code.visualstudio.com/):  
