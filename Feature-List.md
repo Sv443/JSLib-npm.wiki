@@ -1,42 +1,47 @@
 **[« Home 🏠](https://github.com/Sv443/JSLib-npm/wiki)**
 # This is a list of features that JSLib offers:
 
+<br>
 ## Functions:
 | Name | Description | Return&nbsp;Type | Since&nbsp;Version |
 | --- | --- | --- | --- |
-| [jsl.isEmpty()]() | Checks if a variable is empty | Boolean | 1.4.0 |
-| [jsl.isArrayEmpty()]() | Checks if an array is empty | Boolean | 1.5.0 |
-| [jsl.error()]() | Sends an error message to the console, optionally to a file and/or exits the process | void | 1.5.0 |
-| [jsl.allEqual()]() | Tests whether or not all items of an array are equal | Boolean | 1.5.0 |
-| [jsl.softShutdown()]() | Executes a function before process shutdown | void | 1.5.0 |
-| [jsl.noShudown()]() | Prevents the process from being exited | void | 1.5.0 |
-| [jsl.yesShutdown()]() | Allows the process to be exited if previously prevented by `jsl.noShutdown()` | void | 1.6.0 |
-| [jsl.readableArray()]() | Converts an array to a better readable one | Array<Any> | 1.7.0 |
-| [jsl.mapRange()]() | Transforms a value to a different numerical range | Number | 1.8.0 |
-| [jsl.unused()]() | Indicates an unused variable to a linter | void | 1.8.0 |
-| [jsl.replaceAt()]() | Replaces a character in a string with a different string | String | 1.8.0 |
-| [jsl.randRange()]() | Generates highly randomized numbers from a set numerical range | Number | 1.5.0 |
-| [jsl.randomizeArray()]() | Randomizes all items in an array | Array<Any> | 1.8.0 |
-| [jsl.seededRNG<br>.generateSeededNumbers()]() | Generates a set of random numbers based on a seed (same seed = same numbers) | Object | 1.8.0 |
-| [jsl.seededRNG<br>.generateRandomSeed()]() | Generates a random seed to be used in `generateSeededNumbers()` | Number | 1.8.0 |
-| [jsl.seededRNG<br>.validateSeed()]() | Checks if a seed is valid | Boolean | 1.8.0 |
-| [jsl.foo()]() | foo | foo | 1. |
-| [jsl.foo()]() | foo | foo | 1. |
-| [jsl.foo()]() | foo | foo | 1. |
-| [jsl.foo()]() | foo | foo | 1. |
-| [jsl.foo()]() | foo | foo | 1. |
-net:
-| [jsl.foo()]() | foo | foo | 1. |
-| [jsl.foo()]() | foo | foo | 1. |
-fs:
-| [jsl.foo()]() | foo | foo | 1. |
-| [jsl.foo()]() | foo | foo | 1. |
-| [jsl.foo()]() | foo | foo | 1. |
+| [isEmpty()]() | Checks if a variable is empty | Boolean | 1.4.0 |
+| [isArrayEmpty()]() | Checks if an array is empty | Boolean | 1.5.0 |
+| [error()]() | Sends an error message to the console, optionally to a file and/or exits the process | void | 1.5.0 |
+| [allEqual()]() | Tests whether or not all items of an array are equal | Boolean | 1.5.0 |
+| [softShutdown()]() | Executes a function before process shutdown | void | 1.5.0 |
+| [noShudown()]() | Prevents the process from being exited | void | 1.5.0 |
+| [yesShutdown()]() | Allows the process to be exited if previously prevented by `jsl.noShutdown()` | void | 1.6.0 |
+| [readableArray()]() | Converts an array to a better readable one | Array<Any> | 1.7.0 |
+| [mapRange()]() | Transforms a value to a different numerical range | Number | 1.8.0 |
+| [unused()]() | Indicates an unused variable to a linter | void | 1.8.0 |
+| [replaceAt()]() | Replaces a character in a string with a different string | String | 1.8.0 |
+| [randRange()]() | Generates highly randomized numbers from a set numerical range | Number | 1.5.0 |
+| [randomizeArray()]() | Randomizes all items in an array | Array<Any> | 1.8.0 |
+| [seededRNG<br>.generateSeededNumbers()]() | Generates a set of random numbers based on a seed (same seed = same numbers) | Object | 1.8.0 |
+| [seededRNG<br>.generateRandomSeed()]() | Generates a random seed to be used in `generateSeededNumbers()` | Number | 1.8.0 |
+| [seededRNG<br>.validateSeed()]() | Checks if a seed is valid | Boolean | 1.8.0 |
+| [generateUUID<br>.hexadecimal()]() | Generates a randomized UUID in hexadecimal format | String | 1.5.0 |
+| [generateUUID<br>.decimal()]() | Generates a randomized UUID in decimal format | String | 1.8.0 |
+| [generateUUID<br>.alphanumerical()]() | Generates a randomized UUID in alphanumerical format | String | 1.8.0 |
+| [generateUUID<br>.binary()]() | Generates a randomized UUID in binary format | String | 1.8.0 |
+| [generateUUID<br>.custom()]() | Generates a randomized UUID in a custom format | String | 1.8.0 |
+| [ping()]() | Pings a URL and returns status code, MIME type and response time | Object | 1.6.0 |
+| [downloadFile()]() | Downloads a file from a URL and sends progress callbacks | void | 1.8.0 |
+| [logger()]() | Logs a string to a file with an optional timestamp | void | 1.5.0 |
+| [readdirRecursive()]() | Asynchronously reads a directory and its subdirectories recursively | Array<String> | 1.7.0 |
+| [readdirRecursiveSync()]() | Just like `readdirRecursive()`, but synchronous | Array<String> | 1.7.0 |
 
+<br>
 ## Classes:
-| [jsl.foo]() | foo | - | 1. |
-| [jsl.foo]() | foo | - | 1. |
+| Name | Description | Since&nbsp;Version |
+| --- | --- | --- | --- |
+| [ProgressBar]() | Creates a progress bar in the command line (console) | 1.7.0 |
+| [MenuPrompt]() | Creates an interactive menu in the command line (console) | 1.8.0 |
 
+<br>
 ## Objects:
-| [jsl.foo]() | foo | Object | 1. |
-| [jsl.foo]() | foo | Object | 1. |
+| Name | Description | Since&nbsp;Version |
+| --- | --- | --- | --- |
+| [info]() | This object contains information about JSLib, like the version, the contributors, the documentation URL and more | 1.5.0 |
+| [colors]() | This object can be used to add color to the console output. Is especially useful with [template literals](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals) | 1.8.0 |
