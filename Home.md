@@ -1,4 +1,3 @@
-v1.8.0
 <div align="center" style="text-align: center">  
 
 [![JSLib Banner](https://sv443.net/cdn/jsl/icons/github_banner_abstract_slim_1700x309.png)](https://github.com/Sv443/JSLib-npm/wiki)
@@ -27,5 +26,7 @@ v1.8.0
 **Please feel free to join my Discord server if you have any questions or need help with something:**  
   
 [![Sv443 Network - click to join](https://sv443.net/cdn/jsl/doc/discord_invite.png)](https://discord.gg/aBH4uRG)
+
+(v1.8.0)
 
 </div>
