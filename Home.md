@@ -26,7 +26,7 @@
 **Please feel free to join my Discord server if you have any questions or need help with something:**  
   
 [![Sv443 Network - click to join](https://sv443.net/cdn/jsl/doc/discord_invite.png)](https://discord.gg/aBH4uRG)
-<br>
+<br><br>
 (v1.8.0)
 
 </div>
