@@ -37,7 +37,7 @@
     > Checks whether or not a seed is valid (useful for validating user entered seeds).  
 - **[jsl.generateUUID.hexadecimal()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#generateuuid-hexadecimal)**
     > Generates a hexadecimal [0-9,A-F] UUID based on a format string.  
-- **[jsl.generateUUID.decimal(https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#generateuuid-decimal)]()**
+- **[jsl.generateUUID.decimal()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#generateuuid-decimal)**
     > Generates a decimal [0-9] UUID based on a format string.  
 - **[jsl.generateUUID.alphanumerical()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#generateuuid-alphanumerical)**
     > Generates an alphanumerical [0-9,A-Z] UUID based on a format string.  
