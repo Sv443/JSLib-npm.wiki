@@ -55,7 +55,7 @@
 <br>
 
 ## Deprecated:
-
+⚠️ Some of these features might still be usable but they are not documented and will soon be completely removed, so I don't recommend using them. ⚠️
 | Name | Description | Deprecated&nbsp;Since |
 | --- | --- | --- |
 | isempty() | This was a lower case alias of [isEmpty](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#isempty) | 1.6.5 |
