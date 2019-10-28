@@ -51,3 +51,14 @@
 | --- | --- | --- |
 | [info](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/objects.md#info) | This object contains information about JSLib, like the version, the contributors, the documentation URL and more | 1.5.0 |
 | [colors](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/objects.md#colors) | This object can be used to add color to the console output. Is especially useful with [template literals](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals) | 1.8.0 |
+
+<br>
+
+## Deprecated:
+
+| Name | Description | Deprecated&nbsp;Since |
+| --- | --- | --- |
+| isempty() | This was a lower case alias of [isEmpty](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#isempty) | 1.6.5 |
+| settings | This object used to contain the contents of a `settings.json` file but was removed as it is obsolete. You can just use `require("./settings.json")` instead. | 1.6.6 |
+| version() | This function just returned the version of JSLib. Use the object [info](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/objects.md#info) instead. | 1.8.0 |
+| consoleColor() | This function used to add color to the console output but was deprecated due to the implementation of the [colors](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/objects.md#colors) object. | 1.8.0 |
