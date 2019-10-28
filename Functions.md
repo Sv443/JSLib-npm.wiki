@@ -29,21 +29,21 @@
     > Generates highly randomized numbers from a passed numerical range.  
 - **[jsl.randomizeArray()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#randomizearray)**
     > Randomizes the items inside an array and returns it.   
-- **[jsl.seededRNG.generateSeededNumbers()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#seededrng-generateseedednumbers)**
+- **[jsl.seededRNG.generateSeededNumbers()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#seededrnggenerateseedednumbers)**
     > Generates a set of numbers based on a seed. As long as the seed stays the same, the random numbers will be the same, no matter when and how the function is executed.  
-- **[jsl.seededRNG.generateRandomSeed()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#seededrng-generaterandomseed)**
+- **[jsl.seededRNG.generateRandomSeed()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#seededrnggeneraterandomseed)**
     > Generates a seed to be used in [jsl.generateSeededNumbers()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#seededrng-generateseedednumbers)  
-- **[jsl.seededRNG.validateSeed()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#seededrng-validateseed)**
+- **[jsl.seededRNG.validateSeed()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#seededrngvalidateseed)**
     > Checks whether or not a seed is valid (useful for validating user entered seeds).  
-- **[jsl.generateUUID.hexadecimal()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#generateuuid-hexadecimal)**
+- **[jsl.generateUUID.hexadecimal()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#generateuuidhexadecimal)**
     > Generates a hexadecimal [0-9,A-F] UUID based on a format string.  
-- **[jsl.generateUUID.decimal()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#generateuuid-decimal)**
+- **[jsl.generateUUID.decimal()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#generateuuiddecimal)**
     > Generates a decimal [0-9] UUID based on a format string.  
-- **[jsl.generateUUID.alphanumerical()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#generateuuid-alphanumerical)**
+- **[jsl.generateUUID.alphanumerical()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#generateuuidalphanumerical)**
     > Generates an alphanumerical [0-9,A-Z] UUID based on a format string.  
-- **[jsl.generateUUID.binary()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#generateuuid-binary)**
+- **[jsl.generateUUID.binary()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#generateuuidbinary)**
     > Generates a binary [0-1] UUID based on a format string.  
-- **[jsl.generateUUID.custom()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#generateuuid-custom)**
+- **[jsl.generateUUID.custom()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#generateuuidcustom)**
     > Generates a UUID with a custom charset based on a format string.  
   
 ## Network Stuff:
