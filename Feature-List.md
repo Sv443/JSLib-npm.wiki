@@ -20,14 +20,14 @@
 | [replaceAt()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#replaceat) | Replaces a character in a string with a different string | String | 1.8.0 |
 | [randRange()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#randrange) | Generates highly randomized numbers from a set numerical range | Number | 1.5.0 |
 | [randomizeArray()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#randomizearray) | Randomizes all items in an array | Array<Any> | 1.8.0 |
-| [seededRNG<br>.generateSeededNumbers()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#seededrng-generateseedednumbers) | Generates a set of random numbers based on a seed (same seed = same numbers) | Object | 1.8.0 |
-| [seededRNG<br>.generateRandomSeed()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#seededrng-generaterandomseed) | Generates a random seed to be used in `generateSeededNumbers()` | Number | 1.8.0 |
-| [seededRNG<br>.validateSeed()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#seededrng-validateseed) | Checks if a seed is valid | Boolean | 1.8.0 |
-| [generateUUID<br>.hexadecimal()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#generateuuid-hexadecimal) | Generates a randomized UUID in hexadecimal format | String | 1.5.0 |
-| [generateUUID<br>.decimal()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#generateuuid-decimal) | Generates a randomized UUID in decimal format | String | 1.8.0 |
-| [generateUUID<br>.alphanumerical()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#generateuuid-alphanumerical) | Generates a randomized UUID in alphanumerical format | String | 1.8.0 |
-| [generateUUID<br>.binary()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#generateuuid-binary) | Generates a randomized UUID in binary format | String | 1.8.0 |
-| [generateUUID<br>.custom()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#generateuuid-custom) | Generates a randomized UUID in a custom format | String | 1.8.0 |
+| [seededRNG<br>.generateSeededNumbers()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#seededrnggenerateseedednumbers) | Generates a set of random numbers based on a seed (same seed = same numbers) | Object | 1.8.0 |
+| [seededRNG<br>.generateRandomSeed()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#seededrnggeneraterandomseed) | Generates a random seed to be used in `generateSeededNumbers()` | Number | 1.8.0 |
+| [seededRNG<br>.validateSeed()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#seededrngvalidateseed) | Checks if a seed is valid | Boolean | 1.8.0 |
+| [generateUUID<br>.hexadecimal()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#generateuuidhexadecimal) | Generates a randomized UUID in hexadecimal format | String | 1.5.0 |
+| [generateUUID<br>.decimal()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#generateuuiddecimal) | Generates a randomized UUID in decimal format | String | 1.8.0 |
+| [generateUUID<br>.alphanumerical()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#generateuuidalphanumerical) | Generates a randomized UUID in alphanumerical format | String | 1.8.0 |
+| [generateUUID<br>.binary()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#generateuuidbinary) | Generates a randomized UUID in binary format | String | 1.8.0 |
+| [generateUUID<br>.custom()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#generateuuidcustom) | Generates a randomized UUID in a custom format | String | 1.8.0 |
 | [ping()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#ping) | Pings a URL and returns status code, MIME type and response time | Object | 1.6.0 |
 | [downloadFile()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#downloadfile) | Downloads a file from a URL and sends progress callbacks | void | 1.8.0 |
 | [logger()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#logger) | Logs a string to a file with an optional timestamp | void | 1.5.0 |
