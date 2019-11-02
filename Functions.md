@@ -59,3 +59,7 @@
     > Asynchronously recursively reads a directory, returning an array of all subdirectories and files.  
 - **[jsl.readdirRecursiveSync()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#readdirrecursivesync)**
     > Does the same thing as [jsl.readdirRecursive()](), but synchronously.    
+  
+## Other:
+- **[jsl.runUnitTests()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#rununittests)**
+    > Runs JSLib's unit tests to test if everything is working correctly.  
