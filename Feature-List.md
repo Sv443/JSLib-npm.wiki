@@ -63,3 +63,4 @@
 | settings | This object used to contain the contents of a `settings.json` file but was removed as it is obsolete. You can just use `require("./settings.json")` instead. | 1.6.6 |
 | version() | This function just returned the version of JSLib. Use the object [info](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/objects.md#info) instead. | 1.8.0 |
 | consoleColor() | This function used to add color to the console output but was deprecated due to the implementation of the [colors](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/objects.md#colors) object. | 1.8.0 |
+| runUnitTests() | This function ran JSLib's unit tests. But since running them is not needed to be automated, it was removed again. | 1.8.3 |
