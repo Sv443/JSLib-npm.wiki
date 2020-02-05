@@ -33,7 +33,6 @@
 | [logger()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#logger) | Logs a string to a file with an optional timestamp | void | 1.5.0 |
 | [readdirRecursive()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#readdirrecursive) | Asynchronously reads a directory and its subdirectories recursively | Array<String> | 1.7.0 |
 | [readdirRecursiveSync()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#readdirrecursivesync) | Just like `readdirRecursive()`, but synchronous | Array<String> | 1.7.0 |
-| [runUnitTests()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#rununittests) | Runs JSLib's unit tests to ensure it works properly. | void | 1.8.0 |
 
 <br>
 
