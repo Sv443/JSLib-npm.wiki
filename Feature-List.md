@@ -20,6 +20,7 @@
 | [replaceAt()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#replaceat) | Replaces a character in a string with a different string | String | 1.8.0 |
 | [randRange()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#randrange) | Generates highly randomized numbers from a set numerical range | Number | 1.5.0 |
 | [randomizeArray()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#randomizearray) | Randomizes all items in an array | Array<Any> | 1.8.0 |
+| [removeDuplicates()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#removeduplicates) | Removes all duplicate items from an array | Array<Any> | 1.9.0 |
 | [seededRNG<br>.generateSeededNumbers()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#seededrnggenerateseedednumbers) | Generates a set of random numbers based on a seed (same seed = same numbers) | Object | 1.8.0 |
 | [seededRNG<br>.generateRandomSeed()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#seededrnggeneraterandomseed) | Generates a random seed to be used in `generateSeededNumbers()` | Number | 1.8.0 |
 | [seededRNG<br>.validateSeed()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#seededrngvalidateseed) | Checks if a seed is valid | Boolean | 1.8.0 |
@@ -33,6 +34,8 @@
 | [logger()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#logger) | Logs a string to a file with an optional timestamp | void | 1.5.0 |
 | [readdirRecursive()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#readdirrecursive) | Asynchronously reads a directory and its subdirectories recursively | Array<String> | 1.7.0 |
 | [readdirRecursiveSync()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#readdirrecursivesync) | Just like `readdirRecursive()`, but synchronous | Array<String> | 1.7.0 |
+| [pause()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#pause) | Waits for a keypress until continuing with code execution | Promise | 1.9.0 |
+| [inDebugger()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#indebugger) | Checks whether the process is currently running in a debugger environment | Boolean | 1.9.0 |
 
 <br>
 
