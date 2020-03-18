@@ -15,13 +15,13 @@
 
 ## 1.9.0:
 - New Features:
-    - Added function `jsl.removeDuplicates()` to remove duplicate entries in an array (#32)
-    - Added function `jsl.pause()` to wait until user confirmation before continuing code execution (#31)
-	- Added function `jsl.inDebugger()` to check if the process is currently running in a debugger (#28)
+    - Added function `jsl.removeDuplicates()` to remove duplicate entries in an array
+    - Added function `jsl.pause()` to wait until user confirmation before continuing code execution
+	- Added function `jsl.inDebugger()` to check if the process is currently running in a debugger
 - Improvements / Fixes:
-	- `jsl.unused()` now has a rest parameter instead of a single parameter (#34)
-    - Added a localization property to `jsl.MenuPrompt` to enable it for being translated (#29)
-    - Fixed a bug in `jsl.MenuPrompt` by ensuring that the raw mode of the stdin is always set to true (#30)
+	- `jsl.unused()` now has a rest parameter instead of a single parameter
+    - Added a localization property to `jsl.MenuPrompt` to enable it for being translated
+    - Fixed a bug in `jsl.MenuPrompt` by ensuring that the raw mode of the stdin is always set to true
     - Massively improved unit tests
 	- Added a code coverage report
 
@@ -43,7 +43,7 @@
 	- fixed "directory not found" error in the unit test script (#17)
 	- removed function "jsl.runUnitTests()"
 	- added GitHub actions scripts to automate building and publishing
-	- added option to automatically submit a menu in MenuPrompt after typing a single character (#26)
+	- added option to automatically submit a menu in MenuPrompt after typing a single character
 
 <br><br><br>
 
