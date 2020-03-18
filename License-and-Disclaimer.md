@@ -2,7 +2,7 @@
 # License:
 ### JSLib-npm is licensed under the MIT license. You can view all its details [here](https://sv443.net/LICENSE).  
   
-Below is a short summary of the license:  
+Below is a short summary of the license (it is not legal advice though):  
 ### ✅ You can:
 - use this library anywhere
 - copy the source code of the library
