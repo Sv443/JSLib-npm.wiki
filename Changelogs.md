@@ -1,11 +1,11 @@
 **[« Home 🏠](https://github.com/Sv443/JSLib-npm/wiki)**
 # These are all the changelogs of JSLib:
 
-- **[1.9.0](#190)**
+- **[Current: 1.9.0](#190)**
 - **[1.8.4](#184)**
 - **[1.8.3](#183)**
-- **[1.8.2](#182)**
-- **[1.8.1](#181)**
+- **[1.8.2](#181--182)**
+- **[1.8.1](#181--182)**
 - **[1.8.0](#180)**
 - **[1.7.0](#170)**
 - **[1.6.6](#166)**
@@ -14,18 +14,20 @@
 <br><br><br>
 
 ## 1.9.0:
-- new features:
-    - function `jsl.removeDuplicates()` to remove duplicate entries in an array (#32)
-    - function `jsl.pause()` to wait until user confirmation before continuing code execution (#31)
-	- function `jsl.inDebugger()` to check if the process is currently running in a debugger (#28)
-- improvements / fixes:
+- New Features:
+    - Added function `jsl.removeDuplicates()` to remove duplicate entries in an array (#32)
+    - Added function `jsl.pause()` to wait until user confirmation before continuing code execution (#31)
+	- Added function `jsl.inDebugger()` to check if the process is currently running in a debugger (#28)
+- Improvements / Fixes:
 	- `jsl.unused()` now has a rest parameter instead of a single parameter (#34)
-    - added a localization property to `jsl.MenuPrompt` to enable it for being translated (#29)
-    - fixed a bug in `jsl.MenuPrompt` by ensuring that the raw mode of the stdin is always set to true (#30)
-    - massively improved unit tests
-	- added a code coverage report
+    - Added a localization property to `jsl.MenuPrompt` to enable it for being translated (#29)
+    - Fixed a bug in `jsl.MenuPrompt` by ensuring that the raw mode of the stdin is always set to true (#30)
+    - Massively improved unit tests
+	- Added a code coverage report
 
-# 1.8.4:
+<br><br><br>
+
+## 1.8.4:
 - improvements / fixes:
 	- fixed high severity security vulnerabilities in ESLint's dependencies:
     	- [acorn](https://app.snyk.io/vuln/SNYK-JS-ACORN-559469)
