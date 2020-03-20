@@ -1,7 +1,8 @@
 **[« Home 🏠](https://github.com/Sv443/JSLib-npm/wiki)**
 # These are all the changelogs of JSLib:
 
-- **[Current: 1.9.0](#190)**
+- **[Current: 1.9.1](#191)**
+- **[1.9.0](#190)**
 - **[1.8.4](#184)**
 - **[1.8.3](#183)**
 - **[1.8.2](#181--182)**
@@ -10,6 +11,12 @@
 - **[1.7.0](#170)**
 - **[1.6.6](#166)**
 - **[1.6.5](#165)**
+
+<br><br><br>
+
+## 1.9.1:
+- Improvements / Fixes:
+	- `jsl.pause()` now correctly unregisters events thus fixing a bug
 
 <br><br><br>
 
