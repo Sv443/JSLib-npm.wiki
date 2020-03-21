@@ -27,6 +27,6 @@
   
 [![Sv443 Network - click to join](https://sv443.net/cdn/jsl/doc/discord_invite.png)](https://discord.gg/aBH4uRG)
 <br><br><br>
-(Docs version: v1.9)
+(Docs version: v1.9.1)
 
 </div>
