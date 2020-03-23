@@ -9,10 +9,11 @@
 
 </div>
 
+JSLib uses JSDoc to give you hints and syntax highlighting in your code editor. Please read [this section first](https://github.com/Sv443/JSLib-npm/wiki/JSDoc-Format).  
+  
   
 # Menu:
 - [Feature list](https://github.com/Sv443/JSLib-npm/wiki/Feature-List)
-- [JSDoc Format](https://github.com/Sv443/JSLib-npm/wiki/JSDoc-Format)
 - [Functions](https://github.com/Sv443/JSLib-npm/wiki/Functions)
 - [Classes](https://github.com/Sv443/JSLib-npm/wiki/Classes)
 - [Objects](https://github.com/Sv443/JSLib-npm/wiki/Objects)
