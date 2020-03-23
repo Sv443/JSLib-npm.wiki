@@ -9,7 +9,9 @@
 
 </div>
 
-JSLib uses JSDoc to give you hints and syntax highlighting in your code editor. Please read [this section first](https://github.com/Sv443/JSLib-npm/wiki/JSDoc-Format).  
+<br>
+
+JSLib uses JSDoc to give you hints and syntax highlighting in your code editor. It will save you many times from navigating this documentation so please read [this section first](https://github.com/Sv443/JSLib-npm/wiki/JSDoc-Format).  
   
   
 # Menu:
