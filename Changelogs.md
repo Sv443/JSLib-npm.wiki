@@ -1,7 +1,9 @@
 **[« Home 🏠](https://github.com/Sv443/JSLib-npm/wiki)**
 # These are all the changelogs of JSLib:
 
-- **[Current: 1.9.1](#191)**
+- **[Current: 1.9.3](#191)**
+- **[1.9.2](#191)**
+- **[1.9.1](#191)**
 - **[1.9.0](#190)**
 - **[1.8.4](#184)**
 - **[1.8.3](#183)**
@@ -14,9 +16,27 @@
 
 <br><br><br>
 
+## 1.9.3:
+- Improvements / Fixes:
+	- Decreased size of package by adding some files to the `.npmignore` (GitHub issue #45)
+    - Fixed memory leak issues as all events in `jsl.pause()` are now correctly unregistered (GitHub issue #43)
+    - Fixed the JSDoc documentation comments for `jsl.seededRNG.generateSeededNumbers()` and some other functions (GitHub issue #44)
+    - Improved handling of the two separate `package.json` files, for NPM and GPR (GitHub issue #47)
+    - Modified the `.editorconfig` a bit
+
+<br><br><br>
+
+## 1.9.2:
+- Improvements / Fixes:
+	- Fixed some minor docs issues
+    - Added Promise return to `jsl.downloadFile()` and `jsl.readdirRecursive()`
+    - Made "Exit" text localizable in `jsl.MenuPrompt`
+
+<br><br><br>
+
 ## 1.9.1:
 - Improvements / Fixes:
-	- `jsl.pause()` now correctly unregisters events thus fixing a bug
+	- `jsl.pause()` now correctly unregisters events, fixing memory leak issues
 
 <br><br><br>
 
