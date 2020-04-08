@@ -1,5 +1,5 @@
 **[« Home 🏠](https://github.com/Sv443/JSLib-npm/wiki)**
-# These are all functions of the JSLib-npm library:
+# These are all the functions of JSLib:
 ## Miscellaneous:
 - **[jsl.isEmpty()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#isempty)**
     > Checks whether or not a variable is considered "empty" (equal to null, undefined, an empty string **or** an object with length = 0).  
