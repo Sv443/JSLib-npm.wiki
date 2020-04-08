@@ -1,5 +1,5 @@
 **[« Home 🏠](https://github.com/Sv443/JSLib-npm/wiki)**
-# These are all classes of the JSLib-npm library:
+# These are all the classes of JSLib:
 - **[jsl.ProgressBar](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/classes.md#progressbar)**
     > Creates a progress bar directly in the command line (in the console).
     >
