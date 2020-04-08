@@ -4,7 +4,7 @@
 - **[jsl.isEmpty()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#isempty)**
     > Checks whether or not a variable is considered "empty" (equal to null, undefined, an empty string **or** an object with length = 0).  
 - **[jsl.isArrayEmpty()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#isarrayempty)**
-    > Does the same check as [jsl.isEmpty()](), but on every item of an array.  
+    > Does the same check as [jsl.isEmpty()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#isempty), but on every item of an array.  
 - **[jsl.error()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#error)**
     > Logs a colored error message to the console and/or to a file and optionally exits the process.  
 - **[jsl.allEqual()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#allequal)**
