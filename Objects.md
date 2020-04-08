@@ -1,5 +1,5 @@
 **[« Home 🏠](https://github.com/Sv443/JSLib-npm/wiki)**
-# These are all objects of the JSLib-npm library:
+# These are all the objects of JSLib:
 - **[jsl.info]()**
     > This object contains information about JSLib-npm. You can use this object to get the version number, the contributors, the license and more.
 - **[jsl.colors]()**
