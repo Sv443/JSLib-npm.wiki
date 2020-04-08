@@ -1,6 +1,6 @@
 **[« Home 🏠](https://github.com/Sv443/JSLib-npm/wiki)**  
   
-JSLib-npm uses [JSDoc](https://jsdoc.app/) to provide documentation directly inside some IDEs.  
+JSLib uses [JSDoc](https://jsdoc.app/) to provide documentation directly inside some IDEs.  
 Here is an example of how it looks in [Visual Studio Code](https://code.visualstudio.com/):  
 <div align="center" style="text-align: center">
   
