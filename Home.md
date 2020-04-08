@@ -30,6 +30,6 @@ JSLib uses JSDoc to give you hints and syntax highlighting in your code editor. 
   
 [![Sv443 Network - click to join](https://sv443.net/cdn/jsl/doc/discord_invite.png)](https://sv443.net/discord)
 <br><br><br>
-(Docs version: v1.9.2)
+(Docs version: v1.9.3)
 
 </div>
