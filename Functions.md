@@ -29,6 +29,8 @@
     > Generates highly randomized numbers from a passed numerical range.  
 - **[jsl.randomizeArray()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#randomizearray)**
     > Randomizes the items inside an array and returns it.   
+- **[jsl.randomItem()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#randomitem)**
+    > Returns a random item of an array.  
 - **[jsl.seededRNG.generateSeededNumbers()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#seededrnggenerateseedednumbers)**
     > Generates a set of numbers based on a seed. As long as the seed stays the same, the random numbers will be the same, no matter when and how the function is executed.  
 - **[jsl.seededRNG.generateRandomSeed()](https://github.com/Sv443/JSLib-npm/blob/master/docs/features/functions.md#seededrnggeneraterandomseed)**
