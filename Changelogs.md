@@ -1,5 +1,7 @@
 **[« Home 🏠](https://github.com/Sv443/JSLib-npm/wiki)**
-# These are all the changelogs of JSLib:
+# JSLib Changelogs:
+
+<!--
 
 - **[Current: 1.9.4](#194)**
 - **[1.9.3](#193)**
@@ -14,6 +16,8 @@
 - **[1.7.0](#170)**
 - **[1.6.6](#166)**
 - **[1.6.5](#165)**
+
+-->
 
 ### **Latest:**
 **[1.9.4](#194)**
